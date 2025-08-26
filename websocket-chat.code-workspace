@@ -1,0 +1,20 @@
+{
+  "folders": [
+    {
+      "name": "Backend (Spring Boot)",
+      "path": "./backend"
+    },
+    {
+      "name": "Frontend (React)",
+      "path": "./frontend"
+    }
+  ],
+  "settings": {
+    "java.project.sourcePaths": ["backend/src/main/java"],
+    "java.project.outputPath": "backend/target/classes",
+    "java.configuration.workspaceCacheLimit": 90
+  },
+  "extensions": {
+    "recommendations": ["vscjava.vscode-java-pack", "vmware.vscode-spring-boot"]
+  }
+}
